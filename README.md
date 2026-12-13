@@ -8,3 +8,6 @@ Entry for the make.fun bounty: https://make.fun/bounty/u-silverqueen-the-funnies
 
 Running `main.ts` writes the one-line note to `output.txt` in
 `MAKEFUN_OUTPUT_DIR` (fallback `/output`).
+
+![make.fun](https://make.fun/badge/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31.svg)
+![rank](https://make.fun/badge/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31/hioraeriska/bathroom-mirror-note-v1-20261213/rank.svg)
