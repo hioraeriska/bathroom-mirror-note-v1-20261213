@@ -15,3 +15,5 @@ Running `main.ts` writes the one-line note to `output.txt` in
 ![reward](https://make.fun/badge/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31/hioraeriska/bathroom-mirror-note-v1-20261213/reward.svg)
 
 Bounty: https://make.fun/bounty/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31
+
+[make.fun bounty](https://make.fun/bounty/u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31)
